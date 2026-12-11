@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "channel": "preview",
+  "release": "packs-2026.12.1",
+  "packs": [
+    {
+      "id": "greek",
+      "title": "Greek interlinear",
+      "description": "The New Testament word by word in Greek, with plain-English word cards.",
+      "version": "bd0c7b3f16a3",
+      "bytes": 18669568,
+      "sha256": "bd0c7b3f16a3536c7452d32dbb048ad4dd0b3d4ed6a796a1fd3d15e98eb91b3f",
+      "url": "https://github.com/Cybacor-Studies/ready-answer-packs/releases/download/packs-2026.12.1/pack_greek.db"
+    },
+    {
+      "id": "hebrew",
+      "title": "Hebrew interlinear",
+      "description": "The Old Testament word by word in Hebrew, with plain-English word cards.",
+      "version": "f7388e1a4b0a",
+      "bytes": 83738624,
+      "sha256": "f7388e1a4b0ad9735257fd8dfce13a3dcde0d94de63a14d52afb46c0695092fc",
+      "url": "https://github.com/Cybacor-Studies/ready-answer-packs/releases/download/packs-2026.12.1/pack_hebrew.db"
+    },
+    {
+      "id": "library",
+      "title": "Study library",
+      "description": "Bible dictionary, Tyndale study notes, people, places and a timeline.",
+      "version": "7ba873cf54f5",
+      "bytes": 41668608,
+      "sha256": "7ba873cf54f5e3623d3b84a99624859467645c2173c1315fc180c5e9f2434c45",
+      "url": "https://github.com/Cybacor-Studies/ready-answer-packs/releases/download/packs-2026.12.1/pack_library.db"
+    }
+  ],
+  "videos": [
+    {
+      "mediaId": "test-video",
+      "version": "859cd4b0e69b",
+      "bytes": 948641,
+      "sha256": "859cd4b0e69b589ed9e0ddaf0738b2e1243a695c968ac55ce1ff9c750eb89726",
+      "url": "https://github.com/Cybacor-Studies/ready-answer-packs/releases/download/packs-2026.12.1/test-video.mp4",
+      "captionsUrl": "https://github.com/Cybacor-Studies/ready-answer-packs/releases/download/packs-2026.12.1/test-video.vtt"
+    }
+  ]
+}
